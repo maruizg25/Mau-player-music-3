@@ -1,1 +1,302 @@
-[]
+[
+  {
+    "file": "BTS - SWIM.mp3",
+    "title": "SWIM",
+    "artist": "BTS",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Omar Courtz - KOKO.mp3",
+    "title": "KOKO",
+    "artist": "Omar Courtz",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Michael Jackson - Billie Jean.mp3",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Fuerza Regida, Grupo Frontera - COQUETA.mp3",
+    "title": "COQUETA",
+    "artist": "Fuerza Regida, Grupo Frontera",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef - Cuando No Era Cantante - Remix.mp3",
+    "title": "Cuando No Era Cantante - Remix",
+    "artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Danny Ocean - Me Rehúso.mp3",
+    "title": "Me Rehúso",
+    "artist": "Danny Ocean",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Michael Jackson - Beat It.mp3",
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "W Sound, Beéle, Ovy On The Drums - La Plena - W Sound 05.mp3",
+    "title": "La Plena - W Sound 05",
+    "artist": "W Sound, Beéle, Ovy On The Drums",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Bad Bunny - BAILE INoLVIDABLE.mp3",
+    "title": "BAILE INoLVIDABLE",
+    "artist": "Bad Bunny",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Fuerza Regida - TU SANCHO.mp3",
+    "title": "TU SANCHO",
+    "artist": "Fuerza Regida",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Rels B - TU VAS SIN (fav).mp3",
+    "title": "TU VAS SIN (fav)",
+    "artist": "Rels B",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Huan62 - Skokka.mp3",
+    "title": "Skokka",
+    "artist": "Huan62",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Lil Naay - UNA BABY EN SANTIAGO.mp3",
+    "title": "UNA BABY EN SANTIAGO",
+    "artist": "Lil Naay",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Ryan Castro, Kapo, Gangsta - LA VILLA.mp3",
+    "title": "LA VILLA",
+    "artist": "Ryan Castro, Kapo, Gangsta",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Omar Courtz - POR SI MAÑANA NO ESTOY.mp3",
+    "title": "POR SI MAÑANA NO ESTOY",
+    "artist": "Omar Courtz",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Mr Plata, El Americano 4KT - Las Muñequitas.mp3",
+    "title": "Las Muñequitas",
+    "artist": "Mr Plata, El Americano 4KT",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Jósean Log - Doma.mp3",
+    "title": "Doma",
+    "artist": "Jósean Log",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Romeo Santos, Prince Royce - Dardos.mp3",
+    "title": "Dardos",
+    "artist": "Romeo Santos, Prince Royce",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Plan B - Es un Secreto.mp3",
+    "title": "Es un Secreto",
+    "artist": "Plan B",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Beéle - no tiene sentido.mp3",
+    "title": "no tiene sentido",
+    "artist": "Beéle",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Maisak, Feid, Maluma - Te Entiendo - Remix.mp3",
+    "title": "Te Entiendo - Remix",
+    "artist": "Maisak, Feid, Maluma",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Bad Bunny - EoO.mp3",
+    "title": "EoO",
+    "artist": "Bad Bunny",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Feid, ATL Jacob - LUNA.mp3",
+    "title": "LUNA",
+    "artist": "Feid, ATL Jacob",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "El Bogueto, Yung Beef - Cuando No Era Cantante.mp3",
+    "title": "Cuando No Era Cantante",
+    "artist": "El Bogueto, Yung Beef",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Blessd, Los Money Makers, Prodmonja - NUEVA YORK.mp3",
+    "title": "NUEVA YORK",
+    "artist": "Blessd, Los Money Makers, Prodmonja",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Justin Bieber, Nicki Minaj - Beauty And A Beat.mp3",
+    "title": "Beauty And A Beat",
+    "artist": "Justin Bieber, Nicki Minaj",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Maluma - Borro Cassette.mp3",
+    "title": "Borro Cassette",
+    "artist": "Maluma",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "J Balvin, Bad Bunny - LA CANCIÓN.mp3",
+    "title": "LA CANCIÓN",
+    "artist": "J Balvin, Bad Bunny",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Mon Laferte, Juanes - Amárrame.mp3",
+    "title": "Amárrame",
+    "artist": "Mon Laferte, Juanes",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Bad Bunny - DtMF.mp3",
+    "title": "DtMF",
+    "artist": "Bad Bunny",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Héctor El Father, Wisin & Yandel - El Teléfono.mp3",
+    "title": "El Teléfono",
+    "artist": "Héctor El Father, Wisin & Yandel",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Fuerza Regida - EXCESOS.mp3",
+    "title": "EXCESOS",
+    "artist": "Fuerza Regida",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Ya Ice Dilan, Rey Tony, Helabusador, JipMusic Global, Dj Honda - Dichavate.mp3",
+    "title": "Dichavate",
+    "artist": "Ya Ice Dilan, Rey Tony, Helabusador, JipMusic Global, Dj Honda",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Michael Jackson - Don't Stop 'Til You Get Enough.mp3",
+    "title": "Don't Stop 'Til You Get Enough",
+    "artist": "Michael Jackson",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Zion & Lennox - La player (Bandolera).mp3",
+    "title": "La player (Bandolera)",
+    "artist": "Zion & Lennox",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Milo j - Niño.mp3",
+    "title": "Niño",
+    "artist": "Milo j",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Marc Seguí, Rauw Alejandro, Pol Granch - Tiroteo - Remix.mp3",
+    "title": "Tiroteo - Remix",
+    "artist": "Marc Seguí, Rauw Alejandro, Pol Granch",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Oscar Maydon, Fuerza Regida - Tu Boda.mp3",
+    "title": "Tu Boda",
+    "artist": "Oscar Maydon, Fuerza Regida",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Dominic Fike - Babydoll.mp3",
+    "title": "Babydoll",
+    "artist": "Dominic Fike",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "ARIA VEGA, Ryan Castro - CHÉVERE (premium_remix).mp3",
+    "title": "CHÉVERE (premium_remix)",
+    "artist": "ARIA VEGA, Ryan Castro",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Lenin Ramírez - Todo Lo Fue.mp3",
+    "title": "Todo Lo Fue",
+    "artist": "Lenin Ramírez",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Alleh, Yorghaki - capaz (merengueton).mp3",
+    "title": "capaz (merengueton)",
+    "artist": "Alleh, Yorghaki",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Aventura - El Perdedor.mp3",
+    "title": "El Perdedor",
+    "artist": "Aventura",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Boza, ELENA ROSE - orióN.mp3",
+    "title": "orióN",
+    "artist": "Boza, ELENA ROSE",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Jay Wheeler - De Lejitos.mp3",
+    "title": "De Lejitos",
+    "artist": "Jay Wheeler",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "KAROL G - Si Antes Te Hubiera Conocido.mp3",
+    "title": "Si Antes Te Hubiera Conocido",
+    "artist": "KAROL G",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Bad Bunny, Ozuna, Farruko, Arcángel, Ñengo Flow, DJ Luian, Mambo Kingz - Diles.mp3",
+    "title": "Diles",
+    "artist": "Bad Bunny, Ozuna, Farruko, Arcángel, Ñengo Flow, DJ Luian, Mambo Kingz",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Frankie Ruiz - Tú Con Él.mp3",
+    "title": "Tú Con Él",
+    "artist": "Frankie Ruiz",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Beéle, Ovy On The Drums - mi refe.mp3",
+    "title": "mi refe",
+    "artist": "Beéle, Ovy On The Drums",
+    "genre": "Top 50 Ecuador"
+  },
+  {
+    "file": "Mon Laferte - Tu Falta De Querer.mp3",
+    "title": "Tu Falta De Querer",
+    "artist": "Mon Laferte",
+    "genre": "Top 50 Ecuador"
+  }
+]
